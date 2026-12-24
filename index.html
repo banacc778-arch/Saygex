@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luyện thi Vật lí 10 – Ôn tập Học kì I</title>
+<title>Luyện thi Địa lí 10 – Thủy quyển, Đất & Sinh quyển</title>
 <style>
 :root{--bg:#f7f5f0;--card:#fff;--tx:#1f2328;--mut:#6b7280;--pri:#0284c7;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;--bd:#e5e1d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17150f;--card:#221f17;--tx:#f1ede4;--mut:#a39e90;--pri:#38bdf8;--ok:#4ade80;--okb:#14532d;--no:#f87171;--nob:#7f1d1d;--bd:#3a3528}}
@@ -38,50 +38,74 @@ button.sec{background:transparent;color:var(--pri);border:1px solid var(--pri)}
 </main>
 <script>
 const MC=[
-["Lĩnh vực nghiên cứu nào sau đây là của Vật lí?","Nghiên cứu sự thay đổi của các chất khi kết hợp với nhau.","Nghiên cứu sự phát minh và phát triển của vi khuẩn.","Nghiên cứu các dạng chuyển động và các dạng năng lượng khác nhau.","Nghiên cứu sự hình thành các tầng lớp xã hội.",2],
-["Đối tượng nghiên cứu của Vật lí là gì?","Các dạng vận động và tương tác của vật chất.","Nhiệt động lực học.","Quy luật tương tác của năng lượng.","Vật chất và năng lượng.",0],
-["Kí hiệu 'Output' mang ý nghĩa là gì?","Đầu vào.","Đầu ra.","Cực dương.","Cực âm.",1],
-["Ngồi trên xe buýt chuyển động thẳng đều, phanh đột ngột thì người sẽ bị:","Chúi người về phía trước.","Ngã người sang phải.","Ngã người về phía sau.","Ngã người sang trái.",0],
-["Độ dịch chuyển và quãng đường đi được bằng nhau khi vật:","Chuyển động tròn.","Chuyển động thẳng và không đổi chiều.","Chuyển động thẳng và đổi chiều 1 lần.","Chuyển động thẳng và đổi chiều 2 lần.",1],
-["Đơn vị nào sau đây là đơn vị gia tốc?","m/s²","N/s²","km/h","m/s",0],
-["Tính chất nào là của vận tốc, không phải của tốc độ?","Đặc trưng cho sự nhanh chậm.","Có đơn vị km/h.","Không thể bằng 0.","Có phương xác định.",3],
-["Vận tốc tức thời là gì?","Vận tốc của vật chuyển động rất nhanh.","Vận tốc tính rất nhanh.","Vận tốc tại một thời điểm trong quá trình chuyển động.","Vận tốc trong quãng đường rất ngắn.",2],
-["Ca nô so với nước yên là 10 m/s, dòng nước 2 m/s. Xuôi dòng thì vận tốc so với bờ là:","14 m/s","12 m/s","6 m/s","5 m/s",1],
-["Tốc độ là đại lượng đặc trưng cho:","Tính chất nhanh hay chậm của chuyển động.","Sự thay đổi hướng.","Khả năng duy trì chuyển động.","Sự thay đổi vị trí.",0],
-["Đồ thị độ dịch chuyển - thời gian thẳng đều là đoạn nào ở hình vẽ?","Từ 0 đến t1.","Từ t1 đến t2.","Từ 0 đến t2.","Không có lúc nào.",0],
-["Công thức tính gia tốc từ t0 đến t là:","a = (v - v0) / (t - t0)","a = (v + v0) / (t - t0)","a = (v - v0) / (t + t0)","a = (v + v0) / (t + t0)",0],
-["Độ dịch chuyển chuyển động thẳng chậm dần đều là:","d = v0·t - a·t²","d = v0·t - (1/2)·a·t²","d = v0·t + (1/2)·a·t²","d = v0·t + a·t²",1],
-["Chuyển động biến đổi là chuyển động:","Độ lớn vận tốc không đổi.","Độ dịch chuyển không đổi.","Tốc độ không đổi.","Vận tốc thay đổi theo thời gian.",3],
-["Rơi tự do từ 19,6 m, g = 10 m/s². Vận tốc chạm đất là:","20 m/s","19,6 m/s","9,8 m/s","19,8 m/s",3],
-["Ô tô bắt đầu nhanh dần đều với a = 2 m/s². Sau 10 s vận tốc là:","20 m/s","2 m/s","40 m/s","4 m/s",0],
-["Ô tô đột ngột rẽ phải thì người ngồi trong xe sẽ:","Chúi về phía trước.","Ngả về phía sau.","Ngã sang bên trái.","Ngã sang bên phải.",2],
-["Tổng hợp lực là thay thế:","Nhiều lực bằng một lực có tác dụng giống hệt.","Hai lực bằng một lực.","Hai lực bằng nhiều lực.","Một lực bằng nhiều lực.",0],
-["Hai lực đồng quy, cùng chiều 4 N và 3 N. Hợp lực là:","5 N","1 N","7 N","12 N",2],
-["Vật đang chuyển động 5 m/s, mất hết lực thì vật:","Chậm dần rồi dừng.","Tiếp tục chuyển động thẳng đều 5 m/s.","Dừng lại ngay.","Đổi hướng.",1],
-["Điều nào SAI về hai lực cân bằng?","Cùng giá.","Cùng độ lớn.","Ngược chiều.","Điểm đặt trên hai vật khác nhau.",3],
-["Rơi tự do là chuyển động:","Thẳng đều.","Chậm dần đều.","Nhanh dần.","Nhanh dần đều.",3],
-["Thả rơi tự do từ 80 m, g = 10 m/s². Thời gian rơi là:","4,04 s","8,00 s","4,00 s","2,86 s",2],
-["Hai lực vuông góc 40 N và 30 N. Hợp lực là:","70 N","50 N","60 N","40 N",1],
-["Biểu thức định luật II Newton là:","a = m / F","a = F·m","a = F / m","a = F·m (vô hướng)",2],
-["Khối lượng 0,5 kg, gia tốc 0,6 m/s². Lực tác dụng là:","30 N","3 N","0,3 N","0,03 N",2],
-["Theo định luật III Newton, lực và phản lực có:","Cân bằng nhau.","Cùng chiều.","Cùng điểm đặt.","Cùng độ lớn.",3],
-["Người nặng 500 N đứng yên trên mặt đất. Phản lực của đất là:","500 N","Lớn hơn 500 N","Nhỏ hơn 500 N","250 N",0],
-["Đại lượng đặc trưng cho mức quán tính là:","Trọng lượng.","Khối lượng.","Vận tốc.","Lực.",1],
-["Sự rơi tự do là:","Chuyển động thẳng đều.","Không chịu lực nào.","Chỉ dưới tác dụng của trọng lực.","Bỏ qua mọi lực cản.",2]
+["Thủy quyển là lớp nước bao quanh Trái Đất, bao gồm các thành phần chủ yếu nào sau đây?","Nước biển và đại dương, nước trên lục địa, hơi nước trong khí quyển.","Nước ngầm, sông ngòi, hồ đầm và nước trong lòng manti.","Băng hà, nước mưa, nước mặn và lớp vỏ phong hóa.","Nước đại dương, nước suối khoáng và mây tầng bình lưu.",0],
+["Phần lớn lượng nước ngầm trên lục địa có nguồn gốc chủ yếu từ:","Nước từ các đại dương thấm sâu vào lòng đất.","Nước trên mặt đất thấm xuống qua các khe nứt, lớp đất đá.","Hơi nước ngưng tụ trực tiếp trong lõi Trái Đất.","Dung nham nguội lạnh giải phóng ra.",1],
+["Hồ thủy điện Hòa Bình trên sông Đà ở nước ta thuộc loại hồ nào theo nguồn gốc hình thành?","Hồ kiến tạo.","Hồ núi lửa.","Hồ nhân tạo.","Hồ móng ngựa.",2],
+["Nhân tố quan trọng nhất quyết định chế độ nước của một con sông là:","Độ mặn của nước biển và thủy triều.","Chế độ mưa, băng tuyết, nước ngầm, địa hình, thảm thực vật và hồ đầm.","Hướng chảy của dòng biển nóng và lạnh.","Độ dày của lớp vỏ phong hóa.",1],
+["Đặc điểm nào sau đây đúng về băng hà trên lục địa?","Chiếm tỉ lệ nhỏ nhất trong thủy quyển.","Là nguồn dự trữ nước ngọt lớn của Trái Đất.","Chỉ xuất hiện ở vùng Xích đạo.","Không liên quan đến mực nước biển.",1],
+["Sông ở vùng khí hậu nhiệt đới gió mùa thường có đặc điểm chế độ nước:","Điều hòa quanh năm, ít biến động.","Phân chia rõ rệt thành mùa lũ và mùa cạn.","Chủ yếu do băng tan cung cấp.","Không có dòng chảy vào mùa hạ.",1],
+["Hồ miệng núi lửa thường hình thành ở:","Vùng đồng bằng châu thổ rộng lớn.","Miệng núi lửa đã tắt tích tụ nước mưa.","Vùng ven biển có đê chắn sóng.","Khu vực sụt lún kiến tạo kéo dài.",1],
+["Thành phần nào sau đây KHÔNG thuộc nước trên lục địa?","Sông ngòi.","Ao hồ.","Băng hà.","Độ ẩm không khí ở tầng bình lưu.",3],
+["Độ muối trung bình của nước biển và đại dương trên thế giới khoảng:","25‰.","30‰.","35‰.","42‰.",2],
+["Hiện tượng thủy triều có biên độ dao động lớn nhất (triều cường) xảy ra khi:","Trăng khuyết đầu tháng hoặc cuối tháng.","Trăng tròn hoặc không trăng (sóc).","Mặt Trăng vuông góc với Trái Đất và Mặt Trời.","Vào lúc bình minh hằng ngày.",1],
+["Nhiệt độ trung bình của nước biển trên bề mặt đại dương có xu hướng:","Tăng dần từ Xích đạo về hai cực.","Giảm dần từ Xích đạo về hai cực.","Không đổi theo vĩ độ và độ sâu.","Cao nhất ở vùng cực Bắc.",1],
+["Nhiệt độ trung bình của nước biển toàn đại dương thường được nêu ở mức khoảng:","10°C.","17°C.","25°C.","30°C.",1],
+["Dòng biển lạnh thường xuất hiện ở:","Vùng xích đạo, chảy về phía tây.","Vùng ven bờ phía tây các lục địa ở vĩ độ trung bình và thấp.","Vùng cửa sông lớn mùa mưa.","Vùng vịnh kín ít trao đổi nước.",1],
+["Nhân tố nào làm giảm độ muối của nước biển tại các cửa sông lớn?","Bốc hơi mạnh.","Nước ngọt từ sông đổ ra.","Gió mùa thổi liên tục.","Độ sâu đáy biển lớn.",1],
+["Sóng thần thường phát sinh do:","Gió thổi mạnh kéo dài trên mặt biển.","Động đất, núi lửa phun trào hoặc sạt lở lớn dưới đáy biển.","Thủy triều lên cao vào ngày rằm.","Chênh lệch áp suất nhỏ ở vùng ven biển.",1],
+["Triều kém xuất hiện vào thời điểm nào trong chu kì Mặt Trăng?","Trăng tròn.","Không trăng (sóc).","Trăng khuyết (thượng huyền, hạ huyền).","Nhật thực toàn phần.",2],
+["Dòng biển nóng có tác dụng gì đối với khí hậu vùng ven biển đi qua?","Làm khí hậu khô hạn và lạnh hơn.","Làm tăng nhiệt độ và lượng mưa, khí hậu bớt khắc nghiệt.","Ngăn cản hoàn toàn sự hình thành mây.","Làm đóng băng quanh năm.",1],
+["Vùng biển có độ bốc hơi lớn hơn lượng mưa và ít nước sông đổ vào thường có:","Độ muối thấp hơn trung bình.","Độ muối cao hơn trung bình.","Không có độ muối.","Nước hoàn toàn là nước ngọt.",1],
+["Đất là lớp vật chất mỏng bao phủ bề mặt các lục địa và đảo, được hình thành chủ yếu do:","Quá trình trầm tích đáy biển lâu năm.","Quá trình phong hóa các loại đá dưới tác động của các nhân tố hình thành đất.","Sự phun trào của các mảng kiến tạo.","Hoạt động bồi tụ của thủy triều.",1],
+["Nhân tố nào đóng vai trò quan trọng trong việc chi phối quá trình hình thành đất và tác động đến các nhân tố khác?","Khí hậu.","Thủy triều.","Lực Cô-ri-ô-lít.","Độ dốc thềm lục địa.",0],
+["Độ phì của đất là khả năng của đất cung cấp:","Khoáng sản kim loại nặng cho công nghiệp.","Nước, chất dinh dưỡng và các yếu tố cần thiết cho thực vật sinh trưởng.","Độ mặn ổn định cho thủy sản.","Ánh sáng trực tiếp cho rễ cây.",1],
+["Đá mẹ ảnh hưởng trực tiếp nhất đến:","Vĩ độ địa lí của khu vực.","Thành phần khoáng, màu sắc và một số tính chất lí, hóa của đất.","Chu kì thủy triều ven biển.","Độ cao tầng ô-zôn.",1],
+["Địa hình dốc mạnh thường khiến tầng đất:","Rất dày và giàu mùn.","Mỏng, dễ bị xói mòn, rửa trôi chất dinh dưỡng.","Không thể có thực vật sinh sống.","Luôn ngập nước quanh năm.",1],
+["Sinh vật tham gia hình thành đất chủ yếu thông qua:","Tạo ra động đất kiến tạo.","Cung cấp chất hữu cơ, phân giải xác sinh vật và giữ đất.","Làm thay đổi độ mặn đại dương.","Tăng độ nghiêng trục Trái Đất.",1],
+["Biện pháp nào góp phần quan trọng trong việc chống xói mòn và thoái hóa đất?","Phá rừng làm nương rẫy trên sườn dốc.","Trồng, bảo vệ rừng, làm ruộng bậc thang và bón phân hữu cơ.","Khai thác nước ngầm quá mức.","Độc canh liên tục không cải tạo.",1],
+["Thời gian hình thành đất được tính bằng:","Vài ngày đến vài tuần.","Hàng trăm, hàng nghìn hoặc hàng triệu năm.","Chỉ phụ thuộc vào mùa mưa.","Khoảng thời gian một chu kì trăng.",1],
+["Sinh quyển là bộ phận của lớp vỏ Trái Đất nơi có sự sống tồn tại, gồm:","Toàn bộ khí quyển, thạch quyển và lõi ngoài.","Phần thấp của khí quyển, toàn bộ thủy quyển và phần trên thạch quyển.","Chỉ riêng lớp đất mặt và mặt biển.","Tầng bình lưu và lớp manti trên.",1],
+["Đặc điểm nào KHÔNG đúng với sinh quyển?","Có khối lượng nhỏ hơn nhiều so với các quyển khác.","Có khả năng tích lũy năng lượng.","Có mối quan hệ mật thiết với các quyển khác.","Hoàn toàn độc lập, không chịu ảnh hưởng của khí hậu và đất.",3],
+["Nhân tố tự nhiên nào chi phối rõ rệt sự phân bố sinh vật theo vĩ độ?","Nhiệt độ và ánh sáng.","Độ dày lớp vỏ Trái Đất.","Lực hút của Mặt Trăng.","Độ sâu rãnh đại dương.",0],
+["Giới hạn sinh thái là:","Khoảng giá trị của một nhân tố sinh thái mà sinh vật có thể tồn tại và phát triển.","Tổng diện tích rừng ngập mặn trên Trái Đất.","Độ sâu tối đa của đại dương.","Độ dày của tầng mùn.",0],
+["Con người tác động đến sinh quyển theo hướng tích cực thông qua hoạt động:","Phá rừng đầu nguồn tràn lan.","Xả nước thải chưa xử lí ra sông biển.","Thành lập khu bảo tồn, trồng rừng và phục hồi hệ sinh thái.","Săn bắt trái phép động vật quý hiếm.",2],
+["Thực vật ưa sáng thường phân bố ở:","Tầng dưới cùng của rừng rậm ẩm.","Tầng tán cao, nơi trống trải, nhiều ánh sáng.","Hang động tối hoàn toàn.","Đáy vực sâu không có ánh sáng.",1],
+["Rừng ngập mặn ven biển có vai trò nổi bật là:","Tăng tốc độ xâm nhập mặn vào sâu trong đất liền.","Chắn sóng, chống xói lở bờ biển và bảo vệ đa dạng sinh học.","Làm cạn kiệt nguồn thủy sản ven bờ.","Giảm khả năng hấp thụ các-bon.",1],
+["Đất feralit thường phổ biến ở vùng:","Cực Bắc và vùng quanh cực.","Nhiệt đới ẩm gió mùa.","Sa mạc khô hạn quanh năm.","Cao nguyên băng hà vĩnh cửu.",1],
+["Trong các nhân tố sau, nhân tố nào KHÔNG phải nhân tố tự nhiên hình thành đất?","Đá mẹ.","Khí hậu.","Sinh vật.","Khai thác khoáng sản trái phép.",3],
+["Sự thay đổi thảm thực vật từ chân núi lên đỉnh núi phản ánh quy luật:","Phân bố theo kinh độ.","Phân bố theo độ cao địa hình.","Phân bố theo độ sâu đáy biển.","Biến động thủy triều hằng ngày.",1]
 ];
 
 const TF=[
-["Đồ thị vận tốc - thời gian của chất điểm chuyển động thẳng.",
- [["OA: vật chuyển động nhanh dần đều theo chiều dương.",1],["AB: vật đứng yên.",1],["BC: vật chuyển động chậm dần đều theo chiều âm.",0],["BC: vật chuyển động chậm dần đều theo chiều dương.",1]]],
+["Nước trên lục địa và vai trò của thủy quyển.",
+ [["Băng hà là nguồn dự trữ nước ngọt lớn của Trái Đất.",1],["Nước ngầm chỉ tồn tại ở vùng đồng bằng, không có ở miền núi.",0],["Hồ đầm giúp điều tiết dòng chảy và hạn chế lũ cho sông.",1],["Chế độ nước sông hoàn toàn không chịu ảnh hưởng của lớp phủ thực vật.",0]]],
 
-["Sự rơi của vật trong không khí và rơi tự do.",
- [["Vật rơi nhanh hay chậm phụ thuộc lực cản không khí.",1],["Vật nặng bao giờ cũng rơi nhanh hơn vật nhẹ.",0],["Lực cản càng lớn so với trọng lực thì rơi càng chậm.",1],["Bỏ qua ảnh hưởng không khí thì coi là rơi tự do.",1]]],
+["Chế độ sông và các loại hồ trên lục địa.",
+ [["Sông ở vùng có hai mùa mưa - khô rõ rệt thường có mùa lũ và mùa cạn.",1],["Hồ nhân tạo hình thành chủ yếu do hoạt động đắp đập, làm thủy điện.",1],["Hồ núi lửa luôn có diện tích lớn hơn mọi hồ kiến tạo.",0],["Bảo vệ rừng đầu nguồn góp phần duy trì nguồn nước cho sông, hồ.",1]]],
 
-["Quãng đường AC dài 1000 m, B là trung điểm, chiều dương từ A đến C.",
- [["Đi từ A đến B thì quãng đường bằng độ dịch chuyển.",1],["Đi từ A đến C rồi về B thì độ dịch chuyển bằng 500 m.",1],["Đi từ A đến B rồi về A thì độ dịch chuyển bằng 0.",1],["Đi qua lại nhiều chặng thì quãng đường luôn bằng độ dịch chuyển.",0]]],
+["Độ muối và nhiệt độ của nước biển, đại dương.",
+ [["Độ muối trung bình của nước biển thế giới khoảng 35‰.",1],["Độ muối của nước biển chỉ phụ thuộc lượng mưa, không liên quan bốc hơi.",0],["Càng xuống sâu, nhiệt độ nước biển nhìn chung càng giảm.",1],["Cửa sông lớn đổ ra biển thường làm độ muối vùng đó giảm đi.",1]]],
 
-["Đồ thị độ dịch chuyển - thời gian của chuyển động thẳng.",
- [["3 giây đầu vật đang tăng tốc.",0],["3 giây đầu độ lớn vận tốc không đổi.",1],["Từ giây thứ 3 đến 5 chuyển động với vận tốc không đổi.",0],["Vật dừng lại kể từ giây thứ 3.",1]]]
+["Chuyển động của nước biển: sóng, thủy triều và dòng biển.",
+ [["Triều cường xuất hiện vào lúc trăng tròn hoặc không trăng.",1],["Dòng biển nóng thường làm vùng ven biển ấm hơn và ẩm hơn.",1],["Sóng thần chủ yếu do gió mùa thổi nhẹ trên mặt biển gây ra.",0],["Dòng biển lạnh có xu hướng làm giảm lượng mưa ở vùng ven bờ tiếp giáp.",1]]],
+
+["Vai trò của biển và đại dương đối với tự nhiên và kinh tế.",
+ [["Biển Đông giúp khí hậu nước ta bớt khắc nghiệt và tăng độ ẩm.",1],["Khai thác dầu khí, thủy sản và du lịch biển là các hướng kinh tế quan trọng.",1],["Ô nhiễm rác thải nhựa không ảnh hưởng đến sinh vật biển.",0],["Phát triển kinh tế biển cần gắn với bảo vệ hệ sinh thái ven bờ.",1]]],
+
+["Khái niệm và quá trình hình thành đất.",
+ [["Đất là lớp vật chất mỏng trên bề mặt có khả năng cung cấp dinh dưỡng cho cây.",1],["Đất và lớp vỏ phong hóa là hai khái niệm đồng nhất hoàn toàn.",0],["Phong hóa đá là bước quan trọng mở đầu cho quá trình hình thành đất.",1],["Độ phì của đất không thể thay đổi dưới tác động của con người.",0]]],
+
+["Các nhân tố hình thành đất.",
+ [["Đá mẹ ảnh hưởng đến thành phần khoáng và màu sắc của đất.",1],["Khí hậu chi phối mạnh mẽ cường độ phong hóa và quá trình hình thành đất.",1],["Địa hình dốc lớn thường tạo điều kiện giữ tầng đất dày hơn đồng bằng.",0],["Sinh vật cung cấp chất hữu cơ làm giàu thêm tầng mùn cho đất.",1]]],
+
+["Thoái hóa đất và biện pháp bảo vệ đất.",
+ [["Phá rừng trên sườn dốc làm tăng nguy cơ xói mòn và rửa trôi đất.",1],["Luân canh cây trồng và bón phân hữu cơ giúp cải thiện độ phì của đất.",1],["Độc canh liên tục không cải tạo luôn làm đất ngày càng màu mỡ.",0],["Làm ruộng bậc thang là giải pháp hiệu quả chống xói mòn ở miền núi.",1]]],
+
+["Khái niệm và đặc điểm của sinh quyển.",
+ [["Sinh quyển bao gồm phần thấp khí quyển, toàn bộ thủy quyển và phần trên thạch quyển.",1],["Sinh quyển có khối lượng lớn hơn nhiều so với thạch quyển và manti.",0],["Sinh quyển có khả năng tích lũy năng lượng và trao đổi chất.",1],["Các quyển tự nhiên khác tác động qua lại chặt chẽ với sinh quyển.",1]]],
+
+["Nhân tố sinh thái và bảo vệ sinh quyển.",
+ [["Mỗi loài sinh vật có giới hạn sinh thái nhất định đối với nhiệt độ, ánh sáng.",1],["Nước là nguyên liệu thiết yếu cho quá trình quang hợp của thực vật.",1],["Phát triển bền vững đòi hỏi kết hợp khai thác hợp lí với bảo tồn đa dạng sinh học.",1],["Mọi loài thực vật đều sinh trưởng tốt nhất trong bóng râm hoàn toàn.",0]]]
 ];
 
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -118,7 +142,7 @@ function stopTimer() {
 
 function home(){
   stopTimer();
-  app.innerHTML=`<div class="card home"><h2>⚡ Luyện đề Vật lí 10</h2><p style="color:var(--mut)">Ôn tập Học kì I – Trắc nghiệm & Đúng/Sai<br>10 câu ngẫu nhiên từ ngân hàng câu hỏi.</p><button onclick="start()">Bắt đầu ngay</button></div>`
+  app.innerHTML=`<div class="card home"><h2>🌍 Luyện đề Địa lí 10</h2><p style="color:var(--mut)">Ôn tập Bài 11, 12, 14, 15 – Trắc nghiệm & Đúng/Sai<br>15 câu ngẫu nhiên từ ngân hàng câu hỏi.</p><button onclick="start()">Bắt đầu ngay</button></div>`
 }
 
 let W={};try{W=JSON.parse(localStorage.getItem('w')||'{}')}catch(e){}
@@ -131,8 +155,8 @@ function pickRandom(arr, n) {
 }
 
 function start(){
-  const numTf = Math.min(TF.length, Math.random() < 0.4 ? 1 : (Math.random() < 0.7 ? 2 : 3));
-  const numMc = 10 - numTf;
+  const numTf = Math.min(TF.length, 4 + (Math.random() < 0.5 ? 0 : 1));
+  const numMc = 15 - numTf;
 
   const mc = pickRandom(MC, numMc).map(m=>({k:'mc',key:m[0],q:m[0],o:sh([0,1,2,3].map(i=>({t:m[i+1],ok:i===m[5]})))}));
   const tf = pickRandom(TF, numTf).map(t=>({k:'tf',key:t[0],p:t[0],s:sh(t[1])}));
